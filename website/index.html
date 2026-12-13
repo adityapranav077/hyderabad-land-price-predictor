@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hyderabad Land Price Predictor</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Hyderabad Land Price Predictor</h1>
+    <p>Explore locations and estimate land prices</p>
+</header>
+
+<main>
+    <section class="map-section">
+        <h2>Explore Hyderabad</h2>
+        <p>Click anywhere on the map to select a location.</p>
+
+        <div id="map"></div>
+
+        <div class="result">
+            <h3>Selected Location</h3>
+            <p id="location">Click on the map</p>
+            <p id="coordinates"></p>
+        </div>
+    </section>
+
+    <section class="prediction-section">
+        <h2>Enter Land Details</h2>
+
+        <label for="locality">Locality:</label>
+        <input type="text" id="locality"
+               placeholder="Example: Gachibowli">
+
+        <label for="area">Land Area (square yards):</label>
+        <input type="number" id="area"
+               placeholder="Example: 200">
+
+        <label for="metro_distance">Distance to Metro (km):</label>
+        <input type="number" id="metro_distance"
+               step="0.1" placeholder="Example: 2">
+
+        <label for="road_width">Road Width (feet):</label>
+        <input type="number" id="road_width"
+               placeholder="Example: 40">
+
+        <button id="predictButton" type="button">
+            Predict Land Price
+        </button>
+
+        <div class="result">
+            <h3>Prediction Result</h3>
+            <p id="predictionResult">
+                Enter details to get an estimate.
+            </p>
+        </div>
+    </section>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

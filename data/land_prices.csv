@@ -1,0 +1,25 @@
+locality,area_sq_yards,distance_to_metro_km,road_width_ft,price_per_sq_yard_inr
+Gachibowli,200,1.2,40,85000
+Gachibowli,300,0.8,40,90000
+Gachibowli,150,2.0,30,78000
+Gachibowli,250,1.0,60,95000
+Miyapur,200,0.5,40,55000
+Miyapur,300,1.0,30,50000
+Miyapur,150,0.8,40,58000
+Miyapur,250,1.5,60,52000
+Kukatpally,200,0.7,40,70000
+Kukatpally,300,1.2,60,68000
+Kukatpally,150,0.5,30,74000
+Kukatpally,250,1.0,40,71000
+Kondapur,200,1.0,40,80000
+Kondapur,300,0.6,60,88000
+Kondapur,150,1.5,30,75000
+Kondapur,250,0.9,40,83000
+LB Nagar,200,0.8,40,45000
+LB Nagar,300,1.2,60,42000
+LB Nagar,150,0.5,30,48000
+LB Nagar,250,1.0,40,46000
+Uppal,200,0.6,40,50000
+Uppal,300,1.0,60,47000
+Uppal,150,1.5,30,43000
+Uppal,250,0.8,40,51000
